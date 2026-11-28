@@ -1,0 +1,7 @@
+<!doctype html><html lang="fr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="robots" content="noindex"><meta name="referrer" content="no-referrer"><title>Autorisation · Luna Brouillons</title>
+<style>body{font:17px/1.6 -apple-system,system-ui,sans-serif;max-width:640px;margin:8vh auto;padding:0 20px;color:#16181d}h1{font-size:28px;letter-spacing:-.02em}code{display:block;padding:14px;border-radius:12px;background:#f1f1f4;word-break:break-all;font-size:14px;user-select:all}</style></head><body>
+<h1>Autorisation reçue</h1>
+<p id="m">Copie le code ci-dessous et colle-le dans la fenêtre qui te l'a demandé sur ton Mac. Il n'est valable que quelques minutes et ne sert qu'une fois.</p>
+<code id="c"></code>
+<script>var q=new URLSearchParams(location.search),c=q.get("code"),e=q.get("error_description")||q.get("error");document.getElementById("c").textContent=c||"";if(!c){document.getElementById("m").textContent=e?("TikTok a refusé : "+e):"Aucun code reçu."}history.replaceState(null,"",location.pathname);</script>
+</body></html>
